@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-25 14:33 AEDT",
-  "fingerprint": "a729602f6862abb8518db54ffa3de448ebc6b6e6d5c7806150d629ea8cbdd04d",
+  "generated_at": "2026-11-29 12:17 AEDT",
+  "fingerprint": "acd9eca0b4f696960845c6cf764300a5832f521ef6ede836004ccb8004958528",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -157,33 +157,6 @@
       "display_date": "13 NOV",
       "sha": "57f397707c",
       "url": "https://github.com/EdwardH-jedi/Edward_world/commit/57f397707ca78aeea958ab5abf26472010376f8b"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "fix: refresh portfolio evidence and vulnerable dependencies (#16)",
-      "category": "FIX / RELIABILITY",
-      "date": "2026-10-29T08:09:37Z",
-      "display_date": "29 OCT",
-      "sha": "032f2624e0",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/032f2624e0a7d0515d58375d9ecfc0f6a3e01f14"
-    },
-    {
-      "repo": "Sportsgang",
-      "summary": "test(api): pin booking participant guard and notification recipients (S8) (#21)",
-      "category": "TEST / QUALITY",
-      "date": "2026-10-29T08:09:01Z",
-      "display_date": "29 OCT",
-      "sha": "b5f91ad5eb",
-      "url": "https://github.com/EdwardH-jedi/Sportsgang/commit/b5f91ad5ebf2d01941637c1a0bb76f0c93dda2e2"
-    },
-    {
-      "repo": "AFL_predict",
-      "summary": "fix: enforce UTC ordering in temporal leakage guards (#8)",
-      "category": "FIX / RELIABILITY",
-      "date": "2026-10-29T08:07:16Z",
-      "display_date": "29 OCT",
-      "sha": "3c03e97372",
-      "url": "https://github.com/EdwardH-jedi/AFL_predict/commit/3c03e973728f54c7cee4e02a274b8f3449573701"
     }
   ],
   "latest": [
@@ -217,20 +190,22 @@
   ],
   "repo_counts": {
     "SILENCE1-Interactive": 4,
-    "Edward_world": 14,
-    "Sportsgang": 1,
-    "AFL_predict": 1
+    "Edward_world": 13
   },
   "category_counts": {
     "ENGINEERING": 3,
     "DOCS / EVIDENCE": 4,
     "PRODUCT / FEATURE": 8,
-    "FIX / RELIABILITY": 4,
-    "TEST / QUALITY": 1
+    "FIX / RELIABILITY": 2
   },
   "weekly_repo_counts": {},
   "weekly_category_counts": {},
   "repo_meta": {
+    "AFL_predict": {
+      "pushed_at": "2026-11-28T08:30:02Z",
+      "language": "Python",
+      "url": "https://github.com/EdwardH-jedi/AFL_predict"
+    },
     "SILENCE1-Interactive": {
       "pushed_at": "2026-11-22T07:20:24Z",
       "language": "C#",
@@ -255,11 +230,6 @@
       "pushed_at": "2026-10-29T08:09:01Z",
       "language": "TypeScript",
       "url": "https://github.com/EdwardH-jedi/Sportsgang"
-    },
-    "AFL_predict": {
-      "pushed_at": "2026-10-29T08:07:17Z",
-      "language": "Python",
-      "url": "https://github.com/EdwardH-jedi/AFL_predict"
     },
     "wardrobe": {
       "pushed_at": "2026-10-15T08:44:19Z",
