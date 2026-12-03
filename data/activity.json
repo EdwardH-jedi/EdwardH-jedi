@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 12:17 AEDT",
-  "fingerprint": "acd9eca0b4f696960845c6cf764300a5832f521ef6ede836004ccb8004958528",
+  "generated_at": "2026-12-04 07:32 AEDT",
+  "fingerprint": "003905537e3c88c4965a00ef93f13ad2ea81cc1e5a7fe44825e0b8cca2574b0b",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -202,7 +202,7 @@
   "weekly_category_counts": {},
   "repo_meta": {
     "AFL_predict": {
-      "pushed_at": "2026-11-28T08:30:02Z",
+      "pushed_at": "2026-12-03T14:57:33Z",
       "language": "Python",
       "url": "https://github.com/EdwardH-jedi/AFL_predict"
     },
