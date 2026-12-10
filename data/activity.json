@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 13:27 AEDT",
-  "fingerprint": "22bd2ddb2c819d05e04a52fc2bc459d33b79ae9b05e7a33b9e83bae4a93f8ab5",
+  "generated_at": "2026-12-10 19:50 AEDT",
+  "fingerprint": "c9514d0fe0c09d30460c4787346a8aecdfdc8982b4c139d8e415a336c1b73954",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -201,10 +201,10 @@
   "weekly_repo_counts": {},
   "weekly_category_counts": {},
   "repo_meta": {
-    "AFL_predict": {
-      "pushed_at": "2026-12-04T08:34:43Z",
-      "language": "Python",
-      "url": "https://github.com/EdwardH-jedi/AFL_predict"
+    "no-wukkas-cafe": {
+      "pushed_at": "2026-12-10T06:27:49Z",
+      "language": "TypeScript",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe"
     },
     "SILENCE1-Interactive": {
       "pushed_at": "2026-11-22T07:20:24Z",
@@ -215,11 +215,6 @@
       "pushed_at": "2026-11-14T07:37:02Z",
       "language": "TypeScript",
       "url": "https://github.com/EdwardH-jedi/Edward_world"
-    },
-    "no-wukkas-cafe": {
-      "pushed_at": "2026-11-14T07:23:42Z",
-      "language": "TypeScript",
-      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe"
     },
     "career-quest": {
       "pushed_at": "2026-11-14T07:23:39Z",
