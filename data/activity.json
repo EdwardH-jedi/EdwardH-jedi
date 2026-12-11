@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 19:50 AEDT",
-  "fingerprint": "c9514d0fe0c09d30460c4787346a8aecdfdc8982b4c139d8e415a336c1b73954",
+  "generated_at": "2026-12-11 21:16 AEDT",
+  "fingerprint": "4dadedc21c45179df701756db76e8bb814f9c2837f62076bef43a181edf2e574",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -202,7 +202,7 @@
   "weekly_category_counts": {},
   "repo_meta": {
     "no-wukkas-cafe": {
-      "pushed_at": "2026-12-10T06:27:49Z",
+      "pushed_at": "2026-12-10T13:40:19Z",
       "language": "TypeScript",
       "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe"
     },
