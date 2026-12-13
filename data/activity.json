@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11 21:16 AEDT",
-  "fingerprint": "4dadedc21c45179df701756db76e8bb814f9c2837f62076bef43a181edf2e574",
+  "generated_at": "2026-12-13 19:35 AEDT",
+  "fingerprint": "d684f0f5715451c4e6fa706e5d0eff6edb25fcf00fc0eb25b0bae953e33badd0",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -49,114 +49,6 @@
       "display_date": "14 NOV",
       "sha": "7bb83cbaba",
       "url": "https://github.com/EdwardH-jedi/Edward_world/commit/7bb83cbaba7db4dedb6b956981054006f729d4ae"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat(chart): play the town's track on the chart",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T07:02:28Z",
-      "display_date": "13 NOV",
-      "sha": "d3ad6803e1",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/d3ad6803e1599594f6f48d4f9571c8c17d95d74e"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "perf(chart): prepare islands while the index is open",
-      "category": "ENGINEERING",
-      "date": "2026-11-13T06:54:52Z",
-      "display_date": "13 NOV",
-      "sha": "2f6b2d729e",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/2f6b2d729eaf776de0b95338518c43731cfb898f"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat(chart): make the chart the front door at / (chart overworld phase 5)",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T06:48:01Z",
-      "display_date": "13 NOV",
-      "sha": "865dcf9a8a",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/865dcf9a8a02006906005976fb0a6b7a1d69f798"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat(chart): touch, reduced motion, focus and a performance pass (chart overworld phase 4)",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T02:42:39Z",
-      "display_date": "13 NOV",
-      "sha": "0add9c90f3",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/0add9c90f328f0d7dc06311a8d30b2a659240a73"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "fix(chart): a held key acts once; cover a project interior from an island",
-      "category": "FIX / RELIABILITY",
-      "date": "2026-11-13T02:16:41Z",
-      "display_date": "13 NOV",
-      "sha": "87ce8238d8",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/87ce8238d82923bc2d5b9ce985b977d0fd8205bf"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat(chart): go ashore \u2014 island scenes, places and interiors (chart overworld phase 3)",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T02:10:34Z",
-      "display_date": "13 NOV",
-      "sha": "00e538d019",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/00e538d019e80586c395cfab1003c87b55550f45"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat(chart): bigger landmarks (chart overworld phase 2)",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T01:44:40Z",
-      "display_date": "13 NOV",
-      "sha": "026872b3f7",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/026872b3f71591d5f4ea095dbc484efdf20a6eb5"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "fix(chart): keep the bottle toast's eyebrow in small caps; cover bottle pickup",
-      "category": "FIX / RELIABILITY",
-      "date": "2026-11-13T01:26:04Z",
-      "display_date": "13 NOV",
-      "sha": "7ff5b0e953",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/7ff5b0e953a946d16d4f0c5734deee91e4847c39"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "feat: port the chart overworld to /chart (chart overworld phase 1)",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T01:17:21Z",
-      "display_date": "13 NOV",
-      "sha": "d9fc2903d1",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/d9fc2903d185c32585368f89d4a8edfc8b7225a4"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "docs: drop the last saved-look references",
-      "category": "DOCS / EVIDENCE",
-      "date": "2026-11-13T00:54:37Z",
-      "display_date": "13 NOV",
-      "sha": "97c9c2ca93",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/97c9c2ca9306e1055b1194cbd1ea18255d7deb8e"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "docs: add the chart overworld brief and prototype",
-      "category": "PRODUCT / FEATURE",
-      "date": "2026-11-13T00:31:39Z",
-      "display_date": "13 NOV",
-      "sha": "d479543062",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/d4795430624d15190107acbd1eaad2ac36b3155e"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "chore: remove Wardrobe from the portfolio (chart overworld phase 0)",
-      "category": "DOCS / EVIDENCE",
-      "date": "2026-11-13T00:31:35Z",
-      "display_date": "13 NOV",
-      "sha": "57f397707c",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/57f397707ca78aeea958ab5abf26472010376f8b"
     }
   ],
   "latest": [
@@ -190,13 +82,12 @@
   ],
   "repo_counts": {
     "SILENCE1-Interactive": 4,
-    "Edward_world": 13
+    "Edward_world": 1
   },
   "category_counts": {
-    "ENGINEERING": 3,
-    "DOCS / EVIDENCE": 4,
-    "PRODUCT / FEATURE": 8,
-    "FIX / RELIABILITY": 2
+    "ENGINEERING": 2,
+    "DOCS / EVIDENCE": 2,
+    "PRODUCT / FEATURE": 1
   },
   "weekly_repo_counts": {},
   "weekly_category_counts": {},
@@ -232,6 +123,6 @@
       "url": "https://github.com/EdwardH-jedi/wardrobe"
     }
   },
-  "state": "SHIPPING",
-  "state_meaning": "sustained public commit activity across repositories"
+  "state": "FIXING",
+  "state_meaning": "a few focused public changes"
 }
