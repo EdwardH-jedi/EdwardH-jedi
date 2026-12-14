@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 19:35 AEDT",
-  "fingerprint": "d684f0f5715451c4e6fa706e5d0eff6edb25fcf00fc0eb25b0bae953e33badd0",
+  "generated_at": "2026-12-14 19:58 AEDT",
+  "fingerprint": "f29f30bb601e3fe26bd421b45d3e74f366e5842c339e01f1877820d74964cbcd",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
@@ -40,15 +40,6 @@
       "display_date": "22 NOV",
       "sha": "cc02eb9922",
       "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/cc02eb9922cbf2fb9d405ba0f33274b2a5733fd7"
-    },
-    {
-      "repo": "Edward_world",
-      "summary": "docs: note the chart overworld in the status record and case study (#25)",
-      "category": "DOCS / EVIDENCE",
-      "date": "2026-11-14T07:37:01Z",
-      "display_date": "14 NOV",
-      "sha": "7bb83cbaba",
-      "url": "https://github.com/EdwardH-jedi/Edward_world/commit/7bb83cbaba7db4dedb6b956981054006f729d4ae"
     }
   ],
   "latest": [
@@ -81,12 +72,11 @@
     }
   ],
   "repo_counts": {
-    "SILENCE1-Interactive": 4,
-    "Edward_world": 1
+    "SILENCE1-Interactive": 4
   },
   "category_counts": {
     "ENGINEERING": 2,
-    "DOCS / EVIDENCE": 2,
+    "DOCS / EVIDENCE": 1,
     "PRODUCT / FEATURE": 1
   },
   "weekly_repo_counts": {},
