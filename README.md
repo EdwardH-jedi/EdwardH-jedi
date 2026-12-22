@@ -8,6 +8,17 @@ I built and shipped [**SportsGang for iPhone**](https://apps.apple.com/us/app/sp
 
 <table>
 <tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/EdwardH-jedi/nightrunner"><img src="assets/overview/nightrunner.gif" width="100%" alt="A sorting machine passes a parcel of code through a builder, checks, a picture judge and a second reader, which sends it back once"></a>
+</td>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/EdwardH-jedi/nightrunner">Nightrunner</a></h3>
+<p><sub>Python · Claude Code · Codex</sub></p>
+<p>One AI writes the code while nobody is at the keyboard. Two others try to refuse it. In one run of 24 tasks the last reader stopped 14 defects after every test had passed.</p>
+<p><a href="https://github.com/EdwardH-jedi/nightrunner"><strong>Watch the replay</strong></a> · <a href="https://github.com/EdwardH-jedi/nightrunner/tree/main/tests">Tests</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/EdwardH-jedi/Sportsgang"><img src="assets/overview/sportsgang.svg" width="100%" alt="SportsGang iPhone screens for partner discovery, upcoming sessions and booking a time to play"></a>
 <h3><a href="https://github.com/EdwardH-jedi/Sportsgang">SportsGang</a></h3>
@@ -52,4 +63,13 @@ I built and shipped [**SportsGang for iPhone**](https://apps.apple.com/us/app/sp
 </tr>
 </table>
 
-<sub>I use coding agents for implementation and review. I set the scope, make the design decisions and define the acceptance tests.</sub>
+## How I work with AI
+
+Models write most of my code. I decide what it should be, and build the ways to find out when it is wrong. One thing each of these got wrong, and what caught it:
+
+| Project | What went wrong | Caught by |
+|---|---|---|
+| AFL Predict | An early version beat the bookmaker. Missing odds had been filled with 0.5, so it had beaten a coin | Looking at the data |
+| No Wukkas Café | One storage error at the wrong moment replaced a week of progress with a new game | A second model, with a test that failed |
+| Jakaranda | When only the answer got lost on the way back, sending again posted the same message twice | A second model |
+| Nightrunner | Seven tasks were lost to its own mistakes, not to the code | Reading the log |
