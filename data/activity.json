@@ -1,89 +1,195 @@
 {
-  "generated_at": "2026-12-19 10:42 AEDT",
-  "fingerprint": "b82a30db70cddef171e8608152f998a3cbbbf37253bf1b05572948ef5ac3edcb",
+  "generated_at": "2026-12-23 11:29 AEDT",
+  "fingerprint": "81f250b2a42c3a8c356ecdf64b3809e022e2da6f1e7e110b516fd1a1e29215bb",
   "window_days": 30,
   "public_safe": true,
   "source": "PUBLIC GITHUB",
   "commits": [
     {
-      "repo": "SILENCE1-Interactive",
-      "summary": "Ship the visit only: remove the open-window demo link and sources",
-      "category": "ENGINEERING",
-      "date": "2026-11-22T07:19:14Z",
-      "display_date": "22 NOV",
-      "sha": "6721612743",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/67216127436aeff17953fa8e19489b730f71b06b"
-    },
-    {
-      "repo": "SILENCE1-Interactive",
-      "summary": "README: keep only the visit; remove the open-window web demo",
+      "repo": "no-wukkas-cafe",
+      "summary": "docs: README opens with the caf\u00e9, how AI was used and what is still missing",
       "category": "DOCS / EVIDENCE",
-      "date": "2026-11-22T06:57:04Z",
-      "display_date": "22 NOV",
-      "sha": "aba2c49087",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/aba2c4908717fdc2b26ffc63434ea188492a2295"
+      "date": "2026-12-22T09:06:08Z",
+      "display_date": "22 DEC",
+      "sha": "c87da31dba",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/c87da31dba5b37af794d8c0b4c4e7e7328b1bbb7"
     },
     {
-      "repo": "SILENCE1-Interactive",
-      "summary": "Add README with run links and screenshots",
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(listen): show the message before it is sent, with a dare in it",
       "category": "PRODUCT / FEATURE",
-      "date": "2026-11-22T06:53:29Z",
-      "display_date": "22 NOV",
-      "sha": "4b2b9cf31e",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/4b2b9cf31ec495b2872fa721f25b34f74077bd40"
+      "date": "2026-12-22T04:53:55Z",
+      "display_date": "22 DEC",
+      "sha": "f1c0d7d94b",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/f1c0d7d94bf7ddde07a860486d7ffb992b97582b"
     },
     {
-      "repo": "SILENCE1-Interactive",
-      "summary": "Initial commit: SILENCE1 Interactive Unity project",
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(title): lead with the listening challenge",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-22T03:44:40Z",
+      "display_date": "22 DEC",
+      "sha": "96a44094ef",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/96a44094ef72bb090d9ae7e7161a68e6788fbdab"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "fix(listen): keep the score once the third order is marked, never over a newer day",
+      "category": "FIX / RELIABILITY",
+      "date": "2026-12-22T03:30:44Z",
+      "display_date": "22 DEC",
+      "sha": "ce06d92ed0",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/ce06d92ed0ca4d3988168bac2821e3ce7505d6f1"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(listen): result docket, sharing and one kept score a day",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-22T03:22:48Z",
+      "display_date": "22 DEC",
+      "sha": "c04b0ba73a",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/c04b0ba73aa515208f23a09a3a3a9df3a55b7f25"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(listen): daily listening challenge at ?listen",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-22T03:10:32Z",
+      "display_date": "22 DEC",
+      "sha": "8d4f7bcf7e",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/8d4f7bcf7e67134061abd1d0659436d802fd0e2d"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "docs: log the visual polish",
+      "category": "DOCS / EVIDENCE",
+      "date": "2026-12-12T09:30:36Z",
+      "display_date": "12 DEC",
+      "sha": "e1031b4384",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/e1031b43846d544c0014a277c02de2239c2979dd"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "perf(world): reflect the room in metal and glass only",
       "category": "ENGINEERING",
-      "date": "2026-11-22T06:53:28Z",
-      "display_date": "22 NOV",
-      "sha": "cc02eb9922",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/cc02eb9922cbf2fb9d405ba0f33274b2a5733fd7"
+      "date": "2026-12-12T08:14:27Z",
+      "display_date": "12 DEC",
+      "sha": "1092e5b8ef",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/1092e5b8efc315d74d063a8d05c191843fb4cd47"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "perf(world): lighter geometry, sun shadows drawn once, culling by zone",
+      "category": "ENGINEERING",
+      "date": "2026-12-12T06:01:13Z",
+      "display_date": "12 DEC",
+      "sha": "53de54f199",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/53de54f1993c56f53a8f0f2610a03b08d5ebc75c"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(ui): menu board title, docket week, rail tickets and readable buttons",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-12T04:39:07Z",
+      "display_date": "12 DEC",
+      "sha": "20e589f24f",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/20e589f24f3cbc72104558ddeb7e1c2a49b052e8"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(world): detailed caf\u00e9, street, machine and people",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-12T04:39:07Z",
+      "display_date": "12 DEC",
+      "sha": "a0d9fc4b81",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/a0d9fc4b8162109451d24f49c16128f17bc10bb3"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(a11y): M8-3 station motion, 3D aim palette, HUD contrast over glass",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-08T13:28:12Z",
+      "display_date": "09 DEC",
+      "sha": "08011cfc97",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/08011cfc97314030c0243792234dd540b9b43c80"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(a11y): M8-3 colour-blind-safe palette and in-game reduce motion",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-08T13:21:15Z",
+      "display_date": "09 DEC",
+      "sha": "d516142a6c",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/d516142a6c4f1af8c5b6805f2cf1bc91a2978b64"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(listening): M8-2 staged subtitle removal with a costed override",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-08T12:35:06Z",
+      "display_date": "08 DEC",
+      "sha": "690d05d25c",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/690d05d25c2f0b999b09a07543615b414e1331f7"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(sim): M8-1 regulars' story opens with affinity",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-08T09:59:06Z",
+      "display_date": "08 DEC",
+      "sha": "54b632df4d",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/54b632df4d06f33d9350afd719cdcc5218a7d82d"
     }
   ],
   "latest": [
     {
-      "repo": "SILENCE1-Interactive",
-      "summary": "Ship the visit only: remove the open-window demo link and sources",
-      "category": "ENGINEERING",
-      "date": "2026-11-22T07:19:14Z",
-      "display_date": "22 NOV",
-      "sha": "6721612743",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/67216127436aeff17953fa8e19489b730f71b06b"
-    },
-    {
-      "repo": "SILENCE1-Interactive",
-      "summary": "README: keep only the visit; remove the open-window web demo",
+      "repo": "no-wukkas-cafe",
+      "summary": "docs: README opens with the caf\u00e9, how AI was used and what is still missing",
       "category": "DOCS / EVIDENCE",
-      "date": "2026-11-22T06:57:04Z",
-      "display_date": "22 NOV",
-      "sha": "aba2c49087",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/aba2c4908717fdc2b26ffc63434ea188492a2295"
+      "date": "2026-12-22T09:06:08Z",
+      "display_date": "22 DEC",
+      "sha": "c87da31dba",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/c87da31dba5b37af794d8c0b4c4e7e7328b1bbb7"
     },
     {
-      "repo": "SILENCE1-Interactive",
-      "summary": "Add README with run links and screenshots",
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(listen): show the message before it is sent, with a dare in it",
       "category": "PRODUCT / FEATURE",
-      "date": "2026-11-22T06:53:29Z",
-      "display_date": "22 NOV",
-      "sha": "4b2b9cf31e",
-      "url": "https://github.com/EdwardH-jedi/SILENCE1-Interactive/commit/4b2b9cf31ec495b2872fa721f25b34f74077bd40"
+      "date": "2026-12-22T04:53:55Z",
+      "display_date": "22 DEC",
+      "sha": "f1c0d7d94b",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/f1c0d7d94bf7ddde07a860486d7ffb992b97582b"
+    },
+    {
+      "repo": "no-wukkas-cafe",
+      "summary": "feat(title): lead with the listening challenge",
+      "category": "PRODUCT / FEATURE",
+      "date": "2026-12-22T03:44:40Z",
+      "display_date": "22 DEC",
+      "sha": "96a44094ef",
+      "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe/commit/96a44094ef72bb090d9ae7e7161a68e6788fbdab"
     }
   ],
   "repo_counts": {
-    "SILENCE1-Interactive": 4
+    "no-wukkas-cafe": 15
   },
   "category_counts": {
-    "ENGINEERING": 2,
-    "DOCS / EVIDENCE": 1,
-    "PRODUCT / FEATURE": 1
+    "DOCS / EVIDENCE": 2,
+    "PRODUCT / FEATURE": 10,
+    "FIX / RELIABILITY": 1,
+    "ENGINEERING": 2
   },
-  "weekly_repo_counts": {},
-  "weekly_category_counts": {},
+  "weekly_repo_counts": {
+    "no-wukkas-cafe": 6
+  },
+  "weekly_category_counts": {
+    "DOCS / EVIDENCE": 1,
+    "PRODUCT / FEATURE": 4,
+    "FIX / RELIABILITY": 1
+  },
   "repo_meta": {
     "no-wukkas-cafe": {
-      "pushed_at": "2026-12-18T03:05:33Z",
+      "pushed_at": "2026-12-22T13:49:22Z",
       "language": "TypeScript",
       "url": "https://github.com/EdwardH-jedi/no-wukkas-cafe"
     },
@@ -113,6 +219,6 @@
       "url": "https://github.com/EdwardH-jedi/wardrobe"
     }
   },
-  "state": "FIXING",
-  "state_meaning": "a few focused public changes"
+  "state": "SHIPPING",
+  "state_meaning": "sustained public commit activity across repositories"
 }
